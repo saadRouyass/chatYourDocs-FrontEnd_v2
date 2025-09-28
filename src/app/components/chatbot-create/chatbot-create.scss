@@ -9,6 +9,7 @@
   h2 {
     margin-bottom: 1.5rem;
     color: #1e293b;
+    font-family: system-ui;
   }
 
   .form-group {
@@ -20,6 +21,7 @@
       font-weight: 600;
       margin-bottom: 0.5rem;
       color: #334155;
+      font-family: monospace;
     }
 
     input, textarea, select {
@@ -54,12 +56,13 @@
     margin-top: 1.5rem;
 
     .btn-primary {
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: #007bff;
       color: white;
       padding: 0.5rem 1rem;
       border: none;
       border-radius: 8px;
       cursor: pointer;
+      
     }
 
     .btn-secondary {

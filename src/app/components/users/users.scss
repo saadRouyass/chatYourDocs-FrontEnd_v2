@@ -1,11 +1,13 @@
 //chatyourdocs/src/app/components/users/users.scss
-
+.error-message{
+  font-family: monospace;
+}
 .actions {
   text-align: right;
   margin-bottom: 1rem;
 
   .add-user-btn {
-    background: #1e40af;
+    background: #007bff;
     color: white;
     padding: 0.5rem 1rem;
     border: none;
@@ -34,7 +36,7 @@
     h1 {
       font-size: 2rem;
       font-weight: 600;
-      color: #1e3a8a;
+      color: #007bff;
       margin-bottom: 1.5rem;
       text-align: center;
     }

@@ -1,24 +1,61 @@
-// chatyourdocs/src/app/components/chat/chat.scss
+@use "sass:color";
+// Variables
+$background-color: #f5f7fa;
+$accent-color: #007bff;
+$highlight-color: #1a1a1a;
+$button-primary-bg: #007bff;
+$button-secondary-bg: #6c757d;
+$footer-bg: #e9ecef;
+$card-bg: #ffffff;
+$shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+$border-radius: 8px;
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: $background-color;
+}
+
 .chat-wrapper {
   display: flex;
   flex-direction: column;
-  height: 100%;
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  height: 90vh;
+  max-width: 600px;
+  margin: 2rem auto;
+  border-radius: $border-radius;
+  background-color: $card-bg;
+  box-shadow: $shadow;
   overflow: hidden;
+  border: 1px solid #ddd;
 
   .chat-header {
     padding: 1rem;
-    background: #f5f5f5;
+    background-color: $highlight-color;
     display: flex;
     justify-content: space-between;
     align-items: center;
     border-bottom: 1px solid #ddd;
 
+    h2 {
+      margin: 0;
+      font-size: 1.2rem;
+      color: $accent-color;
+    }
+
     .status {
-      &.active { color: green; }
-      &.paused { color: orange; }
-      &.offline { color: red; }
+      font-weight: bold;
+      color: floralwhite;
+
+      &.active {
+        color: green;
+      }
+      &.paused {
+        color: orange;
+      }
+      &.offline {
+        color: red;
+      }
     }
   }
 
@@ -26,23 +63,23 @@
     flex: 1;
     padding: 1rem;
     overflow-y: auto;
-    background: #fff;
+    background-color: $background-color;
 
     .message {
       padding: 0.5rem 1rem;
       margin-bottom: 0.5rem;
-      border-radius: 20px;
+      border-radius: $border-radius;
       max-width: 70%;
 
       &.user {
-        background: #007bff;
-        color: #fff;
+        background-color: $accent-color;
+        color: white;
         margin-left: auto;
       }
 
       &.bot {
-        background: #e5e5e5;
-        color: #000;
+        background-color: $highlight-color;
+        color: black;
         margin-right: auto;
       }
     }
@@ -52,11 +89,12 @@
     display: flex;
     padding: 0.5rem;
     border-top: 1px solid #ddd;
+    background-color: $footer-bg;
 
     input {
       flex: 1;
       padding: 0.5rem 1rem;
-      border-radius: 20px;
+      border-radius: $border-radius;
       border: 1px solid #ccc;
       outline: none;
     }
@@ -65,14 +103,65 @@
       margin-left: 0.5rem;
       padding: 0.5rem 1rem;
       border: none;
-      background: #007bff;
-      color: #fff;
-      border-radius: 20px;
+      background-color: $button-primary-bg;
+      color: white;
+      border-radius: $border-radius;
       cursor: pointer;
+      transition: background-color 0.3s ease;
 
       &:hover {
-        background: #0056b3;
+        background-color: color.adjust($button-primary-bg, $lightness: -7%);
       }
     }
+  }
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: bold;
+
+  .status-icon {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    display: inline-block;
+    z-index: 3;
+    background-color: green;
+  }
+
+  &.active .status-icon {
+    background-color: green;
+  }
+  &.paused .status-icon {
+    background-color: orange;
+  }
+  &.offline .status-icon {
+    background-color: red;
+  }
+}
+
+.message {
+  padding: 0.5rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 12px;
+  max-width: 70%;
+  line-height: 1.4;
+  font-size: 0.95rem;
+  word-wrap: break-word;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  border: 1px solid $accent-color;
+
+  &.user {
+    background-color: $accent-color;
+    color: white;
+    margin-left: auto;
+  }
+
+  &.bot {
+    background-color: $accent-color; // kept same as your CSS
+    color: white;
+    margin-right: auto;
   }
 }

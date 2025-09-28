@@ -22,6 +22,8 @@ export class Dashboard implements OnInit, OnDestroy {
   chatbotsCount = 4;
   documentsCount = 10;
 
+  isSidebarOpen: boolean = true;
+  
   pageTitle = 'Overview';
   pageSubtitle = "Welcome back! Here's a look at your X-Docs platform.";
 

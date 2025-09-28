@@ -1,11 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>IntelliDocs - Transform Documents into Intelligent Chatbots</title>
-</head>
-<body>
+
     <div class="bg-pattern">
         <div class="floating-element"></div>
         <div class="floating-element"></div>
@@ -14,7 +7,7 @@
     
     <header class="header">
         <nav class="nav">
-            <div class="logo">IntelliDocs</div>
+            <div class="logo"><img src="/LOGO1.png" class="header-logo"/></div>
             <ul class="nav-links">
                 <li><a href="#features">Features</a></li>
                 <li><a href="#demo">Demo</a></li>
@@ -99,35 +92,42 @@
             </div>
         </section>
     </main>
-    
-    <script>
-        // Add smooth scroll behavior
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                document.querySelector(this.getAttribute('href')).scrollIntoView({
-                    behavior: 'smooth'
-                });
-            });
-        });
-        
-        // Add intersection observer for animations
-        const observerOptions = {
-            threshold: 0.1,
-            rootMargin: '0px 0px -50px 0px'
-        };
-        
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.style.animationPlayState = 'running';
-                }
-            });
-        }, observerOptions);
-        
-        document.querySelectorAll('.fade-in').forEach(el => {
-            observer.observe(el);
-        });
-    </script>
-</body>
-</html>
+   <footer class="footer">
+    <div class="footer-content">
+        <div class="footer-logo">
+            <img src="/LOGO2.png" alt="IntelliDocs Logo" class="footer-logo-icon">
+            <p>Transform your documents into intelligent chatbots. Build, deploy, and manage AI-powered conversational experiences with ease.</p>
+        </div>
+        <div class="footer-nav">
+            <div class="footer-column">
+                <h4>Product</h4>
+                <ul>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#api">API</a></li>
+                    <li><a href="#integrations">Integrations</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#documentation">Documentation</a></li>
+                    <li><a href="#help-center">Help Center</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#status">Status</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-social">
+            <a href="#" aria-label="Twitter"><span class="social-icon twitter"></span></a>
+            <a href="#" aria-label="GitHub"><span class="social-icon github"></span></a>
+            <a href="#" aria-label="LinkedIn"><span class="social-icon linkedin"></span></a>
+            <a href="#" aria-label="Email"><span class="social-icon email"></span></a>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2025 IntelliDocs. All rights reserved.</p>
+    </div>
+</footer>
+
+
